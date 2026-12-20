@@ -13,24 +13,15 @@ function reset(){frame=0;houses=0;speed=5;obs=[];p={y:323,vy:0,on:true};$('house
 function jump(){if(state!=='run'){reset();return}if(p.on){p.vy=superJump?-16:-13;p.on=false;beep(380)}}
 $('start').onclick=reset;$('jump').onclick=jump;c.addEventListener('pointerdown',e=>{if(e.target===c)jump()});window.addEventListener('keydown',e=>{if(['Space','ArrowUp','KeyW'].includes(e.code)){e.preventDefault();jump()}});
 for(let i=0;i<6;i++)clouds.push({x:i*170+30,y:55+(i%3)*35});
-function dog(px,py,big=false){x.save();x.translate(px,py);const fur=big?'#68432f':'#c9823e',dark=big?'#3d281f':'#854b2a',cream='#f6d7a5';x.lineCap='round';x.lineJoin='round';
-// cauda e corpo
-x.strokeStyle=dark;x.lineWidth=9;x.beginPath();x.moveTo(-27,-5);x.quadraticCurveTo(-48,-25,-43,-37);x.stroke();x.fillStyle=fur;x.beginPath();x.ellipse(-2,-1,34,20,0,0,Math.PI*2);x.fill();
-// patas
-x.strokeStyle=dark;x.lineWidth=7;for(const lx of [-21,17]){x.beginPath();x.moveTo(lx,10);x.lineTo(lx+2,25);x.stroke();}
-// cabeça, orelha caída e focinho
-x.fillStyle=fur;x.beginPath();x.arc(25,-19,21,0,Math.PI*2);x.fill();x.fillStyle=dark;x.beginPath();x.ellipse(13,-28,8,15,-.45,0,Math.PI*2);x.fill();x.fillStyle=cream;x.beginPath();x.ellipse(42,-11,13,9,.12,0,Math.PI*2);x.fill();
-// olho e nariz
-x.fillStyle='#fff';x.beginPath();x.arc(31,-25,5,0,Math.PI*2);x.fill();x.fillStyle='#171717';x.beginPath();x.arc(33,-25,2.5,0,Math.PI*2);x.fill();x.beginPath();x.arc(52,-13,4,0,Math.PI*2);x.fill();
-// coleira e osso visível na boca do protagonista
-if(!big){x.strokeStyle=bandana?'#e94d70':'#3c9bd5';x.lineWidth=6;x.beginPath();x.arc(23,-7,15,.15,1.15);x.stroke();x.fillStyle='#fff4d0';x.save();x.translate(62,-3);x.rotate(-.15);x.fillRect(-13,-3,26,6);for(const bx of [-13,13]){x.beginPath();x.arc(bx,-5,5,0,Math.PI*2);x.arc(bx,5,5,0,Math.PI*2);x.fill()}x.restore();}else{x.fillStyle='#e6b84d';x.fillRect(15,-5,18,5)}x.restore()}
+const art={dog:new Image(),house:new Image(),chimney:new Image()};art.dog.src='assets/dog-player.svg';art.house.src='assets/dog-house.svg';art.chimney.src='assets/dog-chimney.svg';
+function dog(px,py,big=false){if(art.dog.complete&&art.dog.naturalWidth){x.save();if(big){x.globalAlpha=.88;x.filter='brightness(.68)'}x.drawImage(art.dog,px-57,py-69,116,84);x.restore()}else{x.fillStyle='#c9823e';x.beginPath();x.arc(px,py-15,25,0,Math.PI*2);x.fill()}}
 function draw(){let g=x.createLinearGradient(0,0,0,470);g.addColorStop(0,'#83d1f0');g.addColorStop(1,'#e7f6ff');x.fillStyle=g;x.fillRect(0,0,900,470);x.fillStyle='#fff4b8';x.beginPath();x.arc(770,75,35,0,Math.PI*2);x.fill();clouds.forEach(a=>{x.fillStyle='#ffffffcc';x.beginPath();x.arc(a.x,a.y,20,0,Math.PI*2);x.arc(a.x+25,a.y-8,23,0,Math.PI*2);x.fill()});
-// casas simples e bem separadas: paredes, janelas e telhado plano para indicar o caminho
-const shift=(frame*speed*.55)%210;for(let i=-1;i<6;i++){let a=i*210-shift,ci=(i+20)%4;x.fillStyle=['#f2b66f','#e58d82','#91b8d1','#c3a5d8'][ci];x.fillRect(a,350,190,120);x.fillStyle='#76504b';x.fillRect(a-5,340,200,12);x.fillStyle='#fff0b8';x.fillRect(a+25,372,34,30);x.fillRect(a+112,372,34,30);x.strokeStyle='#a66c54';x.lineWidth=3;x.strokeRect(a+25,372,34,30);x.strokeRect(a+112,372,34,30);x.strokeStyle='#fff0b8';x.beginPath();x.moveTo(a+42,372);x.lineTo(a+42,402);x.moveTo(a+25,387);x.lineTo(a+59,387);x.moveTo(a+129,372);x.lineTo(a+129,402);x.moveTo(a+112,387);x.lineTo(a+146,387);x.stroke();x.fillStyle='#8a5547';x.fillRect(a+78,400,28,70)}
-// faixa superior do telhado onde o cachorro corre
-x.fillStyle='#694b4a';x.fillRect(0,340,900,10);x.fillStyle='#a97855';x.fillRect(0,350,900,5);
-// obstáculos são chaminés vermelhas com contorno e topo amarelo: alvo claro para saltar
-obs.forEach(o=>{x.fillStyle='#713b32';x.fillRect(o.x+3,310,o.w-6,35);x.fillStyle='#c85d48';x.fillRect(o.x,305,o.w,37);x.fillStyle='#f4c45e';x.fillRect(o.x-4,300,o.w+8,8);x.fillStyle='#8f4036';x.fillRect(o.x+7,316,5,5);x.fillRect(o.x+22,328,5,5)});
+// Casas coloridas e repetidas formam um cenário fácil de reconhecer.
+const shift=(frame*speed*.55)%190;for(let i=-1;i<7;i++){let a=i*190-shift;if(art.house.complete&&art.house.naturalWidth){x.drawImage(art.house,a,305,190,165)}else{x.fillStyle='#f2b66f';x.fillRect(a,350,180,120);x.fillStyle='#a34f4d';x.fillRect(a-4,340,188,12)}}
+// Linha contínua do telhado: é o chão seguro onde o cachorro corre.
+x.fillStyle='#694b4a';x.fillRect(0,340,900,11);x.fillStyle='#a97855';x.fillRect(0,351,900,5);
+// Chaminés grandes e contrastantes são os obstáculos que precisam ser pulados.
+obs.forEach(o=>{if(art.chimney.complete&&art.chimney.naturalWidth){x.drawImage(art.chimney,o.x-7,278,49,66)}else{x.fillStyle='#c85d48';x.fillRect(o.x,305,o.w,37)}});
 if(state==='run')dog(30,318,true);if(shield){x.strokeStyle='#6ee7ff';x.lineWidth=4;x.beginPath();x.arc(145,p.y-7,48,0,Math.PI*2);x.stroke()}dog(145,p.y)}
 function over(){state='over';ov.style.display='flex';ov.innerHTML='<div class="panel"><div class="hero">🐶💨🦴</div><h1>O grandalhão chegou!</h1><p>Você atravessou <b>'+houses+' casas</b> e juntou <b>'+coins+' moedas</b>.</p><button class="btn" id="again">TENTAR DE NOVO ↻</button><p><button class="pill" id="againShop">🛒 Loja</button></p></div>';$('again').onclick=reset;$('againShop').onclick=shop}
 function update(){if(state!=='run')return;frame++;speed=Math.min(9,speed+.0008);p.vy+=.62;p.y+=p.vy;if(p.y>=323){p.y=323;p.vy=0;p.on=true}if(frame%95===0)obs.push({x:930,w:35});obs.forEach(o=>o.x-=speed);obs=obs.filter(o=>o.x>-60);if(frame%105===0){houses++;$('houses').textContent=houses;if(houses%3===0){coins++;save();beep(950)}}for(let o of obs){if(145+25>o.x&&145-25<o.x+o.w&&p.y+20>307){if(shield){shield=false;o.x=-100;beep(220)}else{over();break}}}clouds.forEach(a=>{a.x-=speed*.18;if(a.x<-50)a.x=950})}
