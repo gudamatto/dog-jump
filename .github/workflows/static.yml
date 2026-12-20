@@ -38,6 +38,7 @@ jobs:
         with:
           # Upload entire repository
           path: '.'
+      # Cada novo push gera um run limpo, evitando artefatos duplicados em reexecuções.
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
