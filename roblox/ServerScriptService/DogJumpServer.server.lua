@@ -51,12 +51,12 @@ local function makeWorld()
 		-- Obstáculos variados em cima dos telhados
 		if i > 0 and i % 2 == 0 then
 			local z = (i % 4 == 0) and -7 or 7
-			local obstacle = part(world, "Chimney", Vector3.new(7, 12, 7),
-				CFrame.new(x + 25, Config.RoofHeight + 7.5, z), Color3.fromRGB(125, 75, 58), Enum.Material.Brick)
+			local obstacle = part(world, "Chimney", Vector3.new(7, 6, 7),
+				CFrame.new(x + 25, Config.RoofHeight + 4.5, z), Color3.fromRGB(125, 75, 58), Enum.Material.Brick)
 			obstacle.CanCollide = true
 		elseif i > 0 and i % 3 == 0 then
-			part(world, "WaterTank", Vector3.new(10, 9, 10),
-				CFrame.new(x + 32, Config.RoofHeight + 6, -6), Color3.fromRGB(70, 150, 190), Enum.Material.Metal)
+			part(world, "WaterTank", Vector3.new(8, 5, 8),
+				CFrame.new(x + 32, Config.RoofHeight + 3.5, -6), Color3.fromRGB(70, 150, 190), Enum.Material.Metal)
 		end
 
 		-- Moedas em pequenos grupos
@@ -240,15 +240,15 @@ RunService.Heartbeat:Connect(function(dt)
 	end
 	if targetRoot then
 		local current = trex:GetPivot()
-		local target = Vector3.new(targetRoot.Position.X - Config.TrexStartDistance, 28, 0)
-		local nextPos = current.Position:Lerp(target, math.clamp(dt * 0.18, 0, 1))
+		local target = Vector3.new(targetRoot.Position.X - 10, targetRoot.Position.Y + 2, targetRoot.Position.Z)
+		local nextPos = current.Position:Lerp(target, math.clamp(dt * 0.35, 0, 1))
 		trex:PivotTo(CFrame.lookAt(nextPos, nextPos + Vector3.new(1, 0, 0)))
-		if bestDistance < Config.TrexCatchDistance + 70 then
+		if bestDistance < Config.TrexCatchDistance + 55 then
 			local player = Players:GetPlayerFromCharacter(targetRoot.Parent)
 			local data = player and playerData[player]
 			if data and data.shield > 0 then
 				data.shield = 0
-				trex:PivotTo(CFrame.new(targetRoot.Position.X - Config.TrexStartDistance - 35, 28, 0))
+				trex:PivotTo(CFrame.new(targetRoot.Position.X - 85, targetRoot.Position.Y + 2, targetRoot.Position.Z))
 				noticeEvent:FireClient(player, "🛡️ Escudo bloqueou o T-Rex!")
 			elseif bestDistance < Config.TrexCatchDistance then
 				local humanoid = targetRoot.Parent:FindFirstChildOfClass("Humanoid")
