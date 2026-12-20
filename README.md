@@ -1,61 +1,76 @@
 # 🐶 DOG-JUMP 🎮
-### Uma aventura muito divertida pelo telhado!
+### Uma aventura divertida pelos telhados!
 
 <p align="center">
-  <img src="assets/dog-jump-banner.svg" alt="DOG-JUMP: cachorrinho pulando pelos telhados com seu ossinho" width="100%">
+  <img src="assets/dog-jump-banner.svg" alt="DOG-JUMP: cachorrinho pulando pelos telhados" width="100%">
 </p>
 
-Oi, amiguinho! 👋
-
-Um cachorrinho encontrou um ossinho delicioso... mas um cachorro grandão quer pegar o tesouro dele! 😮 Ajude nosso pequeno herói a correr pelos telhados, pular os obstáculos e juntar muitas moedinhas!
+Um cachorrinho encontrou um osso delicioso — mas um bulldog grandalhão está na sua cola! Ajude o pequeno herói a fugir pelos telhados, desviar dos obstáculos e juntar moedas. 🦴
 
 <p align="center">
-  <img src="assets/mascote-dog-jump.svg" alt="Mascote do DOG-JUMP, um cachorrinho simpático com bandana e osso" width="340">
+  <img src="assets/mascote-dog-jump.svg" alt="Mascote do DOG-JUMP" width="300">
 </p>
 
-## 🕹️ Como brincar?
+## 🕹️ Como jogar
 
-1. Aperte **ESPAÇO**, **SETA PARA CIMA** ou **W** para pular.
-2. No celular, toque no botão **PULAR** ou na área do jogo.
-3. Pule as chaminés e os obstáculos. Cuidado para não cair!
-4. A cada **3 casas**, você ganha **1 moedinha**. 🪙
-5. Visite a lojinha e use suas moedas para comprar poderes!
+- **Computador:** pressione **ESPAÇO**, **SETA PARA CIMA** ou **W** para pular.
+- **Celular:** toque no botão **PULAR** ou na área do jogo.
+- Desvie dos obstáculos e tente ir cada vez mais longe.
+- A cada **3 casas atravessadas**, ganhe **1 moeda**. 🪙
 
-## 🎁 O que tem no jogo?
+## 🏠 O que você vai encontrar
 
-- 🐶 Um cachorrinho corajoso carregando seu ossinho.
-- 🐕 Um cachorro grandão na perseguição!
-- 🏠 Telhados, casinhas e obstáculos para pular.
-- 🪙 Moedinhas para juntar durante a aventura.
-- 🎀 Bandana para deixar o cachorrinho estiloso.
-- 🚀 Super pulo para alcançar lugares mais altos.
-- 🛡️ Escudo para escapar de uma batida.
+- 🐶 Um cachorrinho aventureiro com um osso.
+- 🐕 Um bulldog feroz perseguindo o jogador.
+- 🧱 Obstáculos variados: chaminés de diferentes alturas, reservatórios, exaustores e caixas.
+- 🪙 Moedas acumuladas para gastar na loja.
+- 🎀 **Bandana:** acessório visual para o cachorrinho.
+- 🚀 **Super Pulo:** aumenta a força do salto.
+- 🛡️ **Escudo:** bloqueia uma colisão e é consumido quando usado.
 - 🔊 Efeitos sonoros que podem ser ligados ou desligados.
-- 💾 Moedas e melhorias guardadas no navegador.
-- 📱 Dá para jogar no computador ou no celular.
-- 🌟 Funciona offline, sem precisar de internet!
 
-## ▶️ Vamos jogar?
+## 🛒 Loja e progresso
 
-É bem fácil:
+Use as moedas para comprar melhorias:
+
+| Item | Preço | Efeito |
+|---|---:|---|
+| 🎀 Bandana | 5 moedas | Muda o visual do cachorrinho |
+| 🚀 Super Pulo | 8 moedas | Permite saltar mais alto |
+| 🛡️ Escudo | 10 moedas | Protege contra uma colisão |
+
+As moedas, a bandana e o Super Pulo ficam guardados no navegador. O escudo comprado também fica disponível até ser usado. Os dados são armazenados localmente no navegador por meio do **LocalStorage**.
+
+## ▶️ Como executar
 
 1. Baixe ou clone este repositório.
-2. Abra o arquivo **index.html** no Chrome, Edge ou Firefox.
-3. Aperte **JOGAR AGORA** e comece a aventura!
+2. Abra o arquivo **index.html** em um navegador moderno.
+3. Clique em **JOGAR AGORA** e comece a aventura!
 
-Não precisa instalar nada. É só abrir e brincar! 🎉
+Não é necessário instalar dependências ou executar uma etapa de compilação.
 
-## 🧩 Feito com
+## 🧩 Tecnologias
 
-HTML5 · CSS3 · JavaScript · Canvas · LocalStorage · Web Audio API
+- HTML5
+- CSS3
+- JavaScript
+- Canvas
+- LocalStorage
+- Web Audio API
+- Artes em SVG
 
-## 💛 Quem criou?
+## 🌐 Jogue online
 
-Feito com criatividade e diversão por:
+[ Abrir DOG-JUMP no GitHub Pages ](https://gudamatto.github.io/dog-jump/)
+
+## 💛 Créditos
+
+Criado por:
 
 **João Pedro - JOAOJPG8 🎮**
 
 ---
+
 <p align="center">
-  <strong>DOG-JUMP — Pule bem alto, corra bastante e não solte o ossinho! 🦴🐾</strong>
+  <strong>DOG-JUMP — Pule alto, desvie dos obstáculos e proteja seu ossinho! 🐾</strong>
 </p>
