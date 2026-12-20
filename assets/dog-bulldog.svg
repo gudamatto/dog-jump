@@ -1,13 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170">
-<defs><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#79635b"/><stop offset="1" stop-color="#403432"/></linearGradient></defs>
-<ellipse cx="122" cy="145" rx="86" ry="13" fill="#263238" opacity=".18"/>
-<path d="M54 88 Q42 53 57 37 Q76 24 91 49 Q122 30 151 47 Q174 23 193 42 Q207 60 190 91 L183 133 Q169 151 82 147 Q58 139 54 88Z" fill="url(#fur)" stroke="#302724" stroke-width="5"/>
-<path d="M68 64 Q39 53 34 30 Q60 27 82 48Z" fill="#4b3935" stroke="#302724" stroke-width="5"/><path d="M169 49 Q190 22 211 31 Q210 57 187 72Z" fill="#4b3935" stroke="#302724" stroke-width="5"/>
-<path d="M79 76 Q91 61 108 75 L105 91 Q88 99 77 87Z" fill="#f2e5d4"/><path d="M139 74 Q156 61 171 77 L168 91 Q151 99 138 88Z" fill="#f2e5d4"/>
-<ellipse cx="94" cy="81" rx="7" ry="9" fill="#171717"/><ellipse cx="155" cy="81" rx="7" ry="9" fill="#171717"/><circle cx="96" cy="78" r="2" fill="#fff"/><circle cx="157" cy="78" r="2" fill="#fff"/>
-<path d="M84 102 Q119 83 165 103 Q177 117 160 135 Q119 151 83 132 Q70 119 84 102Z" fill="#c28d78" stroke="#302724" stroke-width="4"/>
-<path d="M108 106 Q122 94 140 105 Q143 119 125 121 Q108 120 108 106Z" fill="#211b1a"/><path d="M124 121 L124 135" stroke="#302724" stroke-width="4"/><path d="M101 132 Q124 144 148 130" fill="none" stroke="#302724" stroke-width="4"/>
-<path d="M67 113 L47 123 M177 111 L198 121" stroke="#302724" stroke-width="7" stroke-linecap="round"/>
-<path d="M82 143 L79 159 M164 142 L169 158" stroke="#302724" stroke-width="13" stroke-linecap="round"/>
-<path d="M89 56 Q122 42 161 56" fill="none" stroke="#a98a7b" stroke-width="5" opacity=".6"/>
+<defs>
+ <linearGradient id="coat" x1="0" y1="0" x2="0.15" y2="1"><stop stop-color="#55565a"/><stop offset="1" stop-color="#24262b"/></linearGradient>
+ <linearGradient id="muzzle" x2="0" y2="1"><stop stop-color="#c58c7d"/><stop offset="1" stop-color="#8e5b55"/></linearGradient>
+</defs>
+<ellipse cx="120" cy="151" rx="91" ry="12" fill="#17191d" opacity=".3"/>
+<!-- corpo musculoso e cabeça larga de pitbull -->
+<path d="M45 104 Q36 70 57 49 Q78 31 103 47 Q130 28 157 47 Q187 31 204 58 Q218 84 194 119 L185 145 Q164 158 76 151 Q52 140 45 104Z" fill="url(#coat)" stroke="#17191d" stroke-width="6"/>
+<path d="M70 58 Q45 57 40 31 Q66 25 91 47Z" fill="#34363b" stroke="#17191d" stroke-width="5"/>
+<path d="M157 47 Q183 20 205 32 Q208 57 184 68Z" fill="#34363b" stroke="#17191d" stroke-width="5"/>
+<!-- sobrancelhas inclinadas e olhos intensos -->
+<path d="M72 70 L111 76 M132 76 L174 68" stroke="#17191d" stroke-width="12" stroke-linecap="round"/>
+<path d="M78 83 Q93 69 111 84 L108 99 Q91 106 77 94Z" fill="#e8d7c8"/>
+<path d="M135 84 Q153 69 170 83 L171 95 Q154 106 137 98Z" fill="#e8d7c8"/>
+<ellipse cx="96" cy="88" rx="7" ry="9" fill="#e6a52e"/><ellipse cx="154" cy="88" rx="7" ry="9" fill="#e6a52e"/>
+<circle cx="97" cy="88" r="3.5" fill="#171313"/><circle cx="155" cy="88" r="3.5" fill="#171313"/>
+<!-- focinho enrugado e boca rosnando -->
+<path d="M74 105 Q119 87 174 105 Q189 119 174 139 Q124 158 75 138 Q60 122 74 105Z" fill="url(#muzzle)" stroke="#17191d" stroke-width="5"/>
+<path d="M83 111 Q122 100 165 111 L159 127 Q123 139 89 126Z" fill="#211719" stroke="#382323" stroke-width="3"/>
+<path d="M92 111 L106 111 L104 124 L94 122Z M116 108 L130 108 L129 123 L116 123Z M142 110 L155 111 L151 124 L141 123Z" fill="#fff4df" stroke="#d7c5b5" stroke-width="1.5"/>
+<path d="M106 132 Q124 139 143 131" fill="none" stroke="#4b2428" stroke-width="5" stroke-linecap="round"/>
+<path d="M119 103 Q128 94 139 103 Q139 114 128 116 Q117 114 119 103Z" fill="#171719"/>
+<!-- coleira vermelha com rebites -->
+<path d="M60 133 Q120 155 185 130 L190 145 Q121 172 55 148Z" fill="#a51f2d" stroke="#45171d" stroke-width="4"/>
+<g fill="#ffd36a"><circle cx="82" cy="146" r="4"/><circle cx="119" cy="153" r="4"/><circle cx="158" cy="145" r="4"/></g>
+<path d="M58 143 L43 155 M184 139 L200 149" stroke="#17191d" stroke-width="8" stroke-linecap="round"/>
+<path d="M76 149 L71 164 M171 147 L177 163" stroke="#17191d" stroke-width="14" stroke-linecap="round"/>
 </svg>
