@@ -5,7 +5,7 @@
   <img src="assets/dog-jump-banner.svg" alt="DOG-JUMP: cachorrinho pulando pelos telhados" width="100%">
 </p>
 
-Um cachorrinho encontrou um osso delicioso — mas um bulldog grandalhão está na sua cola! Ajude o pequeno herói a fugir pelos telhados, desviar dos obstáculos e juntar moedas. 🦴
+Um cachorrinho encontrou um osso delicioso — mas um dinossauro T-Rex grandalhão está na sua cola! Ajude o pequeno herói a fugir pelos telhados, desviar dos obstáculos e juntar moedas. 🦴
 
 <p align="center">
   <img src="assets/mascote-dog-jump.svg" alt="Mascote do DOG-JUMP" width="300">
@@ -21,7 +21,7 @@ Um cachorrinho encontrou um osso delicioso — mas um bulldog grandalhão está 
 ## 🏠 O que você vai encontrar
 
 - 🐶 Um cachorrinho aventureiro com um osso.
-- 🐕 Um bulldog feroz perseguindo o jogador.
+- 🦖 Um dinossauro T-Rex feroz perseguindo o jogador.
 - 🧱 Obstáculos variados: chaminés de diferentes alturas, reservatórios, exaustores e caixas.
 - 🪙 Moedas acumuladas para gastar na loja.
 - 🎀 **Bandana:** acessório visual para o cachorrinho.
