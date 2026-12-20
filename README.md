@@ -1,34 +1,61 @@
 # 🐶 DOG-JUMP 🎮
-### A aventura do osso roubado!
+### Uma aventura muito divertida pelo telhado!
 
-DOG-JUMP é um jogo de plataforma 2D no estilo endless runner, desenvolvido com HTML5, CSS3 e JavaScript. Ajude um cachorrinho que roubou um osso a fugir de um cachorro maior, saltando pelos telhados e desviando de obstáculos.
+<p align="center">
+  <img src="assets/dog-jump-banner.svg" alt="DOG-JUMP: cachorrinho pulando pelos telhados com seu ossinho" width="100%">
+</p>
 
-## 🎮 Como jogar
-- Pressione **Espaço**, **↑** ou **W** para pular.
-- No celular, toque em **PULAR** ou na área do jogo.
-- Desvie dos obstáculos e atravesse o maior número possível de casas.
-- A cada **3 casas**, ganhe **1 moeda**.
-- Use as moedas na loja para comprar melhorias.
+Oi, amiguinho! 👋
 
-## ✨ Recursos
-- Execução offline diretamente no navegador.
-- Compatibilidade com computadores e dispositivos móveis.
-- Cenário de casas, telhados, nuvens e obstáculos.
-- Cachorrinho com osso e cachorro perseguidor.
-- Contador de casas e moedas.
-- Loja com bandana, super pulo e escudo.
-- Efeitos sonoros com opção de ativar/desativar.
-- Salvamento de moedas e melhorias no navegador (LocalStorage).
-- Tela inicial, créditos e tela de fim de jogo.
+Um cachorrinho encontrou um ossinho delicioso... mas um cachorro grandão quer pegar o tesouro dele! 😮 Ajude nosso pequeno herói a correr pelos telhados, pular os obstáculos e juntar muitas moedinhas!
 
-## ▶️ Executar
-Abra **index.html** em um navegador moderno. Não precisa de servidor, instalação ou internet.
+<p align="center">
+  <img src="assets/mascote-dog-jump.svg" alt="Mascote do DOG-JUMP, um cachorrinho simpático com bandana e osso" width="340">
+</p>
 
-## 🛠️ Tecnologias
-HTML5 · CSS3 · JavaScript · Canvas API · LocalStorage · Web Audio API
+## 🕹️ Como brincar?
 
-## 👨‍💻 Autor
+1. Aperte **ESPAÇO**, **SETA PARA CIMA** ou **W** para pular.
+2. No celular, toque no botão **PULAR** ou na área do jogo.
+3. Pule as chaminés e os obstáculos. Cuidado para não cair!
+4. A cada **3 casas**, você ganha **1 moedinha**. 🪙
+5. Visite a lojinha e use suas moedas para comprar poderes!
+
+## 🎁 O que tem no jogo?
+
+- 🐶 Um cachorrinho corajoso carregando seu ossinho.
+- 🐕 Um cachorro grandão na perseguição!
+- 🏠 Telhados, casinhas e obstáculos para pular.
+- 🪙 Moedinhas para juntar durante a aventura.
+- 🎀 Bandana para deixar o cachorrinho estiloso.
+- 🚀 Super pulo para alcançar lugares mais altos.
+- 🛡️ Escudo para escapar de uma batida.
+- 🔊 Efeitos sonoros que podem ser ligados ou desligados.
+- 💾 Moedas e melhorias guardadas no navegador.
+- 📱 Dá para jogar no computador ou no celular.
+- 🌟 Funciona offline, sem precisar de internet!
+
+## ▶️ Vamos jogar?
+
+É bem fácil:
+
+1. Baixe ou clone este repositório.
+2. Abra o arquivo **index.html** no Chrome, Edge ou Firefox.
+3. Aperte **JOGAR AGORA** e comece a aventura!
+
+Não precisa instalar nada. É só abrir e brincar! 🎉
+
+## 🧩 Feito com
+
+HTML5 · CSS3 · JavaScript · Canvas · LocalStorage · Web Audio API
+
+## 💛 Quem criou?
+
+Feito com criatividade e diversão por:
+
 **João Pedro - JOAOJPG8 🎮**
 
 ---
-**DOG-JUMP — Pule, corra e proteja seu ossinho! 🦴**
+<p align="center">
+  <strong>DOG-JUMP — Pule bem alto, corra bastante e não solte o ossinho! 🦴🐾</strong>
+</p>
