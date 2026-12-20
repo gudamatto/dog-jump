@@ -59,6 +59,10 @@ Não é necessário instalar dependências ou executar uma etapa de compilação
 - Web Audio API
 - Artes em SVG
 
+## 🎮 Versão Roblox
+
+A primeira base da versão 3D em terceira pessoa está em [`ROBLOX_SETUP.md`](ROBLOX_SETUP.md), com scripts para Roblox Studio na pasta [`roblox/`](roblox/).
+
 ## 🌐 Jogue online
 
 [ Abrir DOG-JUMP no GitHub Pages ](https://gudamatto.github.io/dog-jump/)
