@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180">
+<defs>
+ <linearGradient id="skin" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#9acb55"/><stop offset=".55" stop-color="#69a83e"/><stop offset="1" stop-color="#3f762e"/></linearGradient>
+ <linearGradient id="belly" x2="0" y2="1"><stop stop-color="#f4d78a"/><stop offset="1" stop-color="#c99b52"/></linearGradient>
+</defs>
+<ellipse cx="126" cy="164" rx="108" ry="9" fill="#263b20" opacity=".22"/>
+<!-- cauda -->
+<path d="M91 105 Q54 94 29 113 Q13 125 5 119 Q23 103 37 86 Q58 69 104 82Z" fill="url(#skin)" stroke="#315c29" stroke-width="5" stroke-linejoin="round"/>
+<!-- corpo -->
+<path d="M62 91 Q77 61 125 62 Q165 60 185 91 L181 137 Q151 158 91 147 Q61 133 62 91Z" fill="url(#skin)" stroke="#315c29" stroke-width="5"/>
+<path d="M88 112 Q122 126 174 105 L175 137 Q145 154 96 139Z" fill="url(#belly)" stroke="#9a713d" stroke-width="3"/>
+<!-- pernas -->
+<path d="M91 129 Q82 143 77 157 L62 164 Q59 171 72 172 L108 166 L117 143Z" fill="#5b9638" stroke="#315c29" stroke-width="5" stroke-linejoin="round"/>
+<path d="M145 132 Q157 143 158 157 L148 166 Q145 173 160 172 L190 164 L179 151 L178 130Z" fill="#5b9638" stroke="#315c29" stroke-width="5" stroke-linejoin="round"/>
+<path d="M61 164 L77 160 M147 166 L163 162" stroke="#e6d17a" stroke-width="3" stroke-linecap="round"/>
+<!-- bracinhos -->
+<path d="M160 93 Q177 93 184 108 L177 115 L165 107" fill="none" stroke="#477f32" stroke-width="9" stroke-linecap="round"/>
+<path d="M166 105 L174 108 M170 111 L178 113" stroke="#f1d77f" stroke-width="2.5" stroke-linecap="round"/>
+<!-- pescoço e cabeça -->
+<path d="M143 75 Q149 47 166 39 Q188 29 208 44 L230 67 Q244 79 236 103 Q227 119 203 116 L177 105 Q157 101 143 89Z" fill="url(#skin)" stroke="#315c29" stroke-width="5"/>
+<!-- cristas -->
+<path d="M163 43 L166 22 L179 39 L190 17 L198 43 L211 28 L216 52" fill="#6aa73d" stroke="#315c29" stroke-width="4" stroke-linejoin="round"/>
+<!-- mandíbula -->
+<path d="M183 85 Q211 78 242 91 Q250 100 238 112 Q210 123 180 105Z" fill="#75ae42" stroke="#315c29" stroke-width="4"/>
+<path d="M190 91 Q215 87 240 97 L237 108 Q211 115 188 103Z" fill="#713b32" stroke="#315c29" stroke-width="2"/>
+<!-- dentes -->
+<path d="M197 91 L204 92 L202 103Z M211 91 L218 93 L215 105Z M227 95 L233 97 L229 106Z" fill="#fff3d2" stroke="#d7c49a" stroke-width="1"/>
+<path d="M198 108 L205 106 L207 114Z M218 109 L225 106 L224 115Z" fill="#fff3d2" stroke="#d7c49a" stroke-width="1"/>
+<!-- olho e sobrancelha -->
+<ellipse cx="199" cy="66" rx="9" ry="11" fill="#fff2c7" stroke="#315c29" stroke-width="2"/>
+<ellipse cx="202" cy="67" rx="4" ry="7" fill="#2a241b"/><circle cx="203" cy="64" r="2" fill="#fff"/>
+<path d="M187 53 Q198 45 211 54" fill="none" stroke="#315c29" stroke-width="6" stroke-linecap="round"/>
+<!-- narina -->
+<ellipse cx="231" cy="84" rx="3.5" ry="2.5" fill="#294a25"/>
+<!-- escamas -->
+<path d="M83 78 L91 70 L99 79 M111 70 L119 63 L126 73 M137 75 L145 68 L151 78" fill="none" stroke="#c6e47a" stroke-width="3" stroke-linecap="round"/>
+<path d="M72 101 L80 97 M76 112 L85 108 M151 119 L158 116" stroke="#c6e47a" stroke-width="3" stroke-linecap="round"/>
+</svg>
